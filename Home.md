@@ -1,10 +1,10 @@
-# PROGRAMACION ORIENTAD A OBJETOS EN PYTHON 
+# PROGRAMACION ORIENTADA A OBJETOS EN PYTHON 
 
 ## Consulta teórica/práctica de POO en Python
 
-NOMBRE:Jose David Caraguay Armijos
+NOMBRE: José David Caraguay Armijos
 
-MATERIA: Programacion Orientada a Objetos
+MATERIA: Programación Orientada a Objetos
 
 FECHA: 13-05-2023
 
