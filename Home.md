@@ -65,6 +65,7 @@ En este ejemplo, definimos una clase llamada Saludo con un método llamado salud
 saludo = Saludo()
 saludo.saludar("Juan")
 ```
+En resumen, los métodos son una herramienta importante en la programación orientada a objetos en Python, ya que permiten encapsular la lógica de una clase en funciones que pueden ser invocadas por objetos de esa clase. Los métodos permiten definir comportamientos específicos para cada instancia de una clase, lo que hace que la programación orientada a objetos en Python sea una herramienta muy poderosa para resolver problemas complejos.
 
  
 ## Objetos
@@ -82,8 +83,7 @@ class Persona:
         print(f"Hola, mi nombre es {self.nombre} y tengo {self.edad} años.")
 ```
 
-En resumen, los objetos en Python son instancias de clases que tienen atributos y métodos específicos, y permiten crear programas más complejos y modulares a través de la programación orientada a objetos.
-
+En conclusión, los objetos son una parte fundamental de la programación orientada a objetos en Python y se utilizan para almacenar datos y realizar operaciones sobre esos datos. Los objetos se definen a través de una clase y pueden ser instanciados, modificados y destruidos dinámicamente en tiempo de ejecución. Python es un lenguaje flexible y poderoso para trabajar con objetos y es ampliamente utilizado en muchos campos, desde la ciencia de datos hasta la programación de juegos.
 
  
 ## Constructores
