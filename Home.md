@@ -41,6 +41,7 @@ class Asignatura:
         self.nombre = nombre
         self.nota = nota
 ```
+En conclusión, las clases son una herramienta fundamental en la programación orientada a objetos en Python. Las clases permiten definir la estructura y el comportamiento de los objetos, lo que facilita la creación de jerarquías de clases complejas y la reutilización de código. Las clases en Python son flexibles y poderosas, y permiten trabajar con objetos de manera eficiente y elegante.
  
  
 ## Métodos
